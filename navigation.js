@@ -22,6 +22,13 @@
     "Halloween Decor": { slug: "HalloweenDecor", cid: "6294526" },
     "Tavrea Art": { slug: "TavreaArt", cid: "6295206" },
   };
+  const customPages = {
+    "FAQ's": "/faq.html",
+    "Cancellation and Refund": "/refund.html",
+    "About Us": "/p/aboutus.html",
+    Blog: "/blog.html",
+    Blogs: "/blog.html",
+  };
 
   if (location.hostname === "www.memoriesmakingfactory.com") {
     return;
@@ -49,10 +56,29 @@
       if (link) {
         const url = new URL(link.href, location.href);
         const pagePath = url.pathname.replace(/\/+$/, "");
-        if (pagePath === "/faq") {
+        if (pagePath === "/faq" || pagePath === "/refund") {
           event.preventDefault();
           event.stopImmediatePropagation();
-          location.assign("/faq.html" + url.search + url.hash);
+          const localPage = pagePath === "/faq" ? "/faq.html" : "/refund.html";
+          location.assign(localPage + url.search + url.hash);
+          return;
+        }
+
+        if (pagePath === "/blog") {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          location.assign("/blog.html" + url.search + url.hash);
+          return;
+        }
+
+        if (pagePath === "/blog/balloon-decoration-ideas-for-birthday-parties-gurgaon") {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          location.assign(
+            "/blog/balloon-decoration-ideas-for-birthday-parties-gurgaon.html" +
+              url.search +
+              url.hash,
+          );
           return;
         }
 
@@ -60,6 +86,13 @@
           event.preventDefault();
           event.stopImmediatePropagation();
           location.assign("/p/partyplanner.html" + url.search + url.hash);
+          return;
+        }
+
+        if (pagePath === "/p/aboutus") {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+          location.assign("/p/aboutus.html" + url.search + url.hash);
           return;
         }
 
@@ -81,10 +114,19 @@
       }
 
       const service = target.closest(".tw-cursor-pointer");
-      if (service && service.textContent.trim() === "FAQ's") {
+      const blogCard = target.closest(".blog-card-main-wrapper");
+      if (blogCard) {
         event.preventDefault();
         event.stopImmediatePropagation();
-        location.assign("/faq.html");
+        location.assign("/blog/balloon-decoration-ideas-for-birthday-parties-gurgaon.html");
+        return;
+      }
+
+      const localPage = service && customPages[service.textContent.trim()];
+      if (localPage) {
+        event.preventDefault();
+        event.stopImmediatePropagation();
+        location.assign(localPage);
         return;
       }
 
