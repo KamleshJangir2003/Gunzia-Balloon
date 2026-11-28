@@ -1,0 +1,584 @@
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/cee74ae373b070b17406ce956d92be2d4f258ac7/_buildManifest.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\cee74ae373b070b17406ce956d92be2d4f258ac7\_buildManifest.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/cee74ae373b070b17406ce956d92be2d4f258ac7/_ssgManifest.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\cee74ae373b070b17406ce956d92be2d4f258ac7\_ssgManifest.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/1033-b00f0b7a148964b4.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\1033-b00f0b7a148964b4.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/1399-69e86e42d98b6900.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\1399-69e86e42d98b6900.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/1562-58eac31cef6d7fde.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\1562-58eac31cef6d7fde.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/1788-066494849bbdb445.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\1788-066494849bbdb445.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/1868-eb7400bd4a0941ff.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\1868-eb7400bd4a0941ff.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/1988-ffff63565fc4d626.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\1988-ffff63565fc4d626.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/2265-105481c5f67132aa.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\2265-105481c5f67132aa.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/2287-09664096fb7832e6.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\2287-09664096fb7832e6.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/2682-4d94df112fee1b9b.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\2682-4d94df112fee1b9b.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/29107295-efc2bb3f2a176ae4.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\29107295-efc2bb3f2a176ae4.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/2919-252d242455cff2a7.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\2919-252d242455cff2a7.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/2948.36fd267da08d2dfa.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\2948.36fd267da08d2dfa.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/3333.51a512492143c40c.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\3333.51a512492143c40c.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/3383.011a298ac3760e0b.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\3383.011a298ac3760e0b.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/3641.b53cdd139617703f.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\3641.b53cdd139617703f.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/373-214c9f215fd3751e.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\373-214c9f215fd3751e.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/3935.9cca9de1f365b02c.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\3935.9cca9de1f365b02c.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/3973-027d6b5b23e01f67.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\3973-027d6b5b23e01f67.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/3978-97c1ceabdadabd24.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\3978-97c1ceabdadabd24.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/4429-fc0d7f318cda38ef.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\4429-fc0d7f318cda38ef.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/4474.1542698490c08bb4.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\4474.1542698490c08bb4.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/4505-520e17bfe0eba822.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\4505-520e17bfe0eba822.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/4557.876790bc20323c19.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\4557.876790bc20323c19.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/4640-56be462fb6c76616.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\4640-56be462fb6c76616.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/4814-8330539bcd414120.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\4814-8330539bcd414120.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/4914-afaa3eff646f85f7.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\4914-afaa3eff646f85f7.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/5063.f147c1eac44c0a7a.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\5063.f147c1eac44c0a7a.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/520c8229-4c9591b9d6747540.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\520c8229-4c9591b9d6747540.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/5247db2d-f854cbbf74f45eca.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\5247db2d-f854cbbf74f45eca.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/526-8e88aef6b7fa0079.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\526-8e88aef6b7fa0079.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/5275.9cb172c7ca55e8b2.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\5275.9cb172c7ca55e8b2.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/5675-ad6f24bee375c8fd.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\5675-ad6f24bee375c8fd.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/5684-0318740757834021.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\5684-0318740757834021.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/5843-cdd9c6efdfb0e86e.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\5843-cdd9c6efdfb0e86e.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/6246-bc44f7e2de73f021.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\6246-bc44f7e2de73f021.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/6307-a23929f06c0f72d3.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\6307-a23929f06c0f72d3.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/6379-2c02da35927912af.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\6379-2c02da35927912af.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/6449-95a15fd4090b00a7.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\6449-95a15fd4090b00a7.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/6499-86b31235844bfe87.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\6499-86b31235844bfe87.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/6576-810239f0fb31752f.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\6576-810239f0fb31752f.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/666-5d9854dfbcf047b6.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\666-5d9854dfbcf047b6.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/6873.5e20b8507e0fd974.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\6873.5e20b8507e0fd974.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/7540.e794e7665f21e84b.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\7540.e794e7665f21e84b.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/7856-ddcce7fab292c7a9.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\7856-ddcce7fab292c7a9.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/7909-bd4f32b7cd27269f.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\7909-bd4f32b7cd27269f.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/8388-f1cceb8a29bc8583.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\8388-f1cceb8a29bc8583.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/8487-1221389b086fef8d.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\8487-1221389b086fef8d.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/8557-fe6be1b104210cf2.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\8557-fe6be1b104210cf2.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/8738-cd69e8aa70274369.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\8738-cd69e8aa70274369.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/9142-f14648262b25bb48.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\9142-f14648262b25bb48.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/9228-3e42b637afdf3f9b.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\9228-3e42b637afdf3f9b.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/9247.4e545d5be74e8d92.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\9247.4e545d5be74e8d92.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/9455-55c1bb53a7d0868d.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\9455-55c1bb53a7d0868d.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/9719-6db01feca19e9e87.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\9719-6db01feca19e9e87.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/9996-6b5403ab70233cdb.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\9996-6b5403ab70233cdb.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/bd1a647f-d604be8ca7eb3073.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\bd1a647f-d604be8ca7eb3073.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/fc83e031-eb0bc5229e640e1d.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\fc83e031-eb0bc5229e640e1d.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/framework-0db124c142ac4a8f.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\framework-0db124c142ac4a8f.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/main-5a58596fee4b7dbb.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\main-5a58596fee4b7dbb.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/pages/index-19097702f5a624f0.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\pages\index-19097702f5a624f0.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/pages/shop/[categoryName]-120015eb82b2de5b.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\pages\shop\[categoryName]-120015eb82b2de5b.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/pages/_app-35aed7a21f67ed4c.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\pages\_app-35aed7a21f67ed4c.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/polyfills-c67a75d1b6f99dc8.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\polyfills-c67a75d1b6f99dc8.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/chunks/webpack-e76f8dffe3db242c.js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\chunks\webpack-e76f8dffe3db242c.js
+Content Type: application/javascript
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/css/1caf3a5990a7037e.css
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\css\1caf3a5990a7037e.css
+Content Type: text/css
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/css/3600c80387f65451.css
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\css\3600c80387f65451.css
+Content Type: text/css
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/css/60b3417c3c3f04af.css
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\css\60b3417c3c3f04af.css
+Content Type: text/css
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/css/91894bacdf024b5f.css
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\css\91894bacdf024b5f.css
+Content Type: text/css
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/css/a755f6fbb9f703e7.css
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\css\a755f6fbb9f703e7.css
+Content Type: text/css
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/css/c665e51d5b2103cf.css
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\css\c665e51d5b2103cf.css
+Content Type: text/css
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/css/d964038067cd944f.css
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\css\d964038067cd944f.css
+Content Type: text/css
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/css/e7297c73fc42858d.css
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\css\e7297c73fc42858d.css
+Content Type: text/css
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/css/f0e5723e751378d4.css
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\css\f0e5723e751378d4.css
+Content Type: text/css
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/media/ajax-loader.0b80f665.gif
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\media\ajax-loader.0b80f665.gif
+Content Type: image/gif
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/media/builder-sprite.8d1853e8.svg
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\media\builder-sprite.8d1853e8.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/media/slick.25572f22.eot
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\media\slick.25572f22.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/media/slick.25572f22.eot?
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\media\slick.25572f22-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/media/slick.653a4cbb.woff
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\media\slick.653a4cbb.woff
+Content Type: font/woff
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/media/slick.6aa1ee46.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\media\slick.6aa1ee46.ttf
+Content Type: font/ttf
+
+Uri: https://cdn.dotpe.in/ds_assets/cee74ae373b070b17406ce956d92be2d4f258ac7/_next/static/media/slick.f895cfdf.svg
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\ds_assets\cee74ae373b070b17406ce956d92be2d4f258ac7\_next\static\media\slick.f895cfdf.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.dotpe.in/longtail/additional_pages/5727819/g5LKXpWM.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\additional_pages\5727819\g5LKXpWM.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/favicon/5727819/VtnA0btl.png
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\favicon\5727819\VtnA0btl.png
+Content Type: image/png
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/4nwLcosd.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\4nwLcosd.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/6FH0LIVS.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\6FH0LIVS.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/6WOsH5NO.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\6WOsH5NO.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/7DLAHo3N.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\7DLAHo3N.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/aZ2FPkuO.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\aZ2FPkuO.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/BTwlvTeh.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\BTwlvTeh.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/DHTKj4sr.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\DHTKj4sr.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/Dnzorjw2.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\Dnzorjw2.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/fGzYFesP.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\fGzYFesP.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/ipGNqkYb.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\ipGNqkYb.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/q6TMvxLp.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\q6TMvxLp.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/r7jIUxgb.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\r7jIUxgb.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/S7puGjNm.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\S7puGjNm.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/TeZSgsfl.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\TeZSgsfl.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/tF9L6LE1.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\tF9L6LE1.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/uBj4TTZ1.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\uBj4TTZ1.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/item_category/5727819/Xite343C.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\item_category\5727819\Xite343C.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/store-items/5727819/jsnbuybm.jpeg
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\store-items\5727819\jsnbuybm.jpeg
+Content Type: image/jpeg
+
+Uri: https://cdn.dotpe.in/longtail/store-logo/5727819/33ftuj7x.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\store-logo\5727819\33ftuj7x.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/themes/5727819/Fmsb6Ahw.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\themes\5727819\Fmsb6Ahw.webp
+Content Type: image/webp
+
+Uri: https://cdn.dotpe.in/longtail/themes/8073865/9sE359Sh.webp
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\longtail\themes\8073865\9sE359Sh.webp
+Content Type: image/webp
+
+Uri: https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\css2
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTc2dphjQ.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTc2dphjQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTc2dthjQ.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTc2dthjQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTc69thjQ.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTc69thjQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcB9xhjQ.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcB9xhjQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTccNxhjQ.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTccNxhjQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTch9thjQ.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTch9thjQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcPtxhjQ.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcPtxhjQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcWdthjQ.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcWdthjQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcWdxhjQ.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCM3FwrK3iLTcvneQg7Ca725JhhKnNqk4j1ebLhAm8SrXTcWdxhjQ.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuBWYMZg.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuBWYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyfMZg.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyfMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZg.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuDyYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuI6fMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyeMZg.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyeMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\s\inter\v20\UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuOKfMZg.ttf
+Content Type: font/ttf
+
+Uri: https://www.googletagmanager.com/gtag/js
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\gtag\js-2
+Content Type: application/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=G-LLCH0NYZ61
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\gtag\js
+Content Type: application/javascript
+
+Uri: https://www.googletagmanager.com/gtag/js?id=UA-162063356-1
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\gtag\js-1
+Content Type: application/javascript
+
+Uri: https://www.memoriesmakingfactory.in/
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\index.htm
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/api/manifest?domain=memoriesmakingfactory.in&banner=Memories Making Factory &logo=https://cdn.dotpe.in/longtail/store-logo/5727819/33ftuj7x.webp&favicon=https://cdn.dotpe.in/longtail/favicon/5727819/VtnA0btl.png&url=https://www.memoriesmakingfactory.in
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\api\manifest
+Content Type: application/json
+
+Uri: https://www.memoriesmakingfactory.in/shop/AdultBirthday?cid=5926762
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\AdultBirthday.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/AnniversaryDecor?cid=5926792
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\AnniversaryDecor.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/BabyShower?cid=5926794
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\BabyShower.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/BabyWelcome?cid=5926795
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\BabyWelcome.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/BacheloretteParty?cid=5926799
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\BacheloretteParty.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/CanopyDecoration?cid=5926800
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\CanopyDecoration.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/CarBootDecor?cid=5928889
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\CarBootDecor.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/GanpatiDecor?cid=5926815
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\GanpatiDecor.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/GurujiSatsang?cid=5926806
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\GurujiSatsang.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/HaldiMehndi?cid=5926805
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\HaldiMehndi.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/KidsActivities?cid=5927182
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\KidsActivities.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/KidsBirthday?cid=5926781
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\KidsBirthday.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/PremiumSetup?cid=5926789
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\PremiumSetup.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/ProposalSetup?cid=5926803
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\ProposalSetup.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/RoomDecorations?cid=5926766
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\RoomDecorations.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/TerraceDecoration?cid=5926802
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\TerraceDecoration.html
+Content Type: text/html
+
+Uri: https://www.memoriesmakingfactory.in/shop/VenueDecorations?cid=5926790
+File Name: C:\Users\Admin\Downloads\gunziaballoon\www.memoriesmakingfactory.in\shop\VenueDecorations.html
+Content Type: text/html
+
