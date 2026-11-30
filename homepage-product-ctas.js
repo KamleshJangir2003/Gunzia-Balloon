@@ -10,6 +10,9 @@
     "widget-c4b7af3ba4d6c"
   ];
   const phoneNumber = "918302151144";
+  const footerPhoneNumber = "8302151144";
+  const footerPhoneLink = "tel:+918302151144";
+  const footerEmail = "gunziaballoondecor@gmail.com";
   const actionsSelector = widgetIds.map((id) => `#${id} .product-contact-actions`).join(", ");
   const actionLinkSelector = widgetIds.map((id) => `#${id} .product-contact-actions a`).join(", ");
   const whatsappSelector = widgetIds.map((id) => `#${id} .product-contact-actions .product-whatsapp`).join(", ");
@@ -100,6 +103,23 @@
     call.setAttribute("aria-label", `Call about ${title}`);
   }
 
+  function updateFooterContact() {
+    const footer = document.getElementById("footer") || document.querySelector("footer");
+    if (!footer) return;
+
+    footer.querySelectorAll('a[href^="tel:"]').forEach((link) => {
+      if (link.getAttribute("href") !== footerPhoneLink) link.setAttribute("href", footerPhoneLink);
+      if (link.textContent.trim() !== footerPhoneNumber) link.textContent = footerPhoneNumber;
+    });
+
+    footer.querySelectorAll('a[href^="mailto:"]').forEach((link) => {
+      if (link.getAttribute("href") !== `mailto:${footerEmail}`) {
+        link.setAttribute("href", `mailto:${footerEmail}`);
+      }
+      if (link.textContent.trim() !== footerEmail) link.textContent = footerEmail;
+    });
+  }
+
   function setup() {
     addStyles();
 
@@ -111,12 +131,16 @@
     };
 
     updateCards();
+    updateFooterContact();
 
     let scheduled = false;
     const observer = new MutationObserver((records) => {
       const hasTargetChanges = records.some((record) => {
         const target = record.target.nodeType === 1 ? record.target : record.target.parentElement;
-        return widgetIds.some((id) => {
+        const footer = document.getElementById("footer") || document.querySelector("footer");
+        const isFooterChange =
+          footer && (!target || target === footer || footer.contains(target) || target.contains(footer));
+        return isFooterChange || widgetIds.some((id) => {
           const widget = document.getElementById(id);
           return widget && (!target || target === widget || widget.contains(target) || target.contains(widget));
         });
@@ -127,6 +151,7 @@
       requestAnimationFrame(() => {
         scheduled = false;
         updateCards();
+        updateFooterContact();
       });
     });
     observer.observe(document.body, {
