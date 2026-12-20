@@ -53,8 +53,9 @@
           <details class="mmf-home-more">
             <summary class="mmf-home-nav-link">More</summary>
             <div class="mmf-home-more-dropdown">
+              <a href="/shop/AdultBirthday.html?cid=5926762">Explore Decor Options</a>
               <a href="/p/partyplanner.html">Party Planning</a>
-              <a href="/faq.html">FAQs</a>
+              <a href="/faq.html">FAQ's</a>
               <a href="/refund.html">Cancellation and Refund</a>
               <a href="/p/aboutus.html">About Us</a>
               <a href="/blog.html">Blogs</a>
@@ -200,7 +201,7 @@
     const existingCityMenu = header.querySelector(".mmf-city-menu");
 
     function placeCityMenu(cityMenu) {
-      if (navLinks && window.matchMedia("(min-width: 601px)").matches) {
+      if (navLinks && window.matchMedia("(min-width: 801px)").matches) {
         cityMenu.classList.add("mmf-city-menu-nav");
         const moreItem = Array.from(navLinks.children).find(function (item) {
           const label = item.querySelector("summary, .mmf-home-nav-more-label, a");
@@ -209,6 +210,13 @@
             (label && label.textContent.trim() === "More")
           );
         });
+        if (
+          cityMenu.parentElement === navLinks &&
+          moreItem &&
+          cityMenu.previousElementSibling === moreItem
+        ) {
+          return;
+        }
         if (moreItem && moreItem.nextElementSibling) {
           navLinks.insertBefore(cityMenu, moreItem.nextElementSibling);
         } else {
@@ -240,6 +248,14 @@
       }
 
       const nextHeaderItem = homeHeaderRow ? null : headerStart.children[1];
+      if (
+        cityMenu.parentElement === headerStart &&
+        (nextHeaderItem
+          ? cityMenu.nextElementSibling === nextHeaderItem
+          : cityMenu === headerStart.lastElementChild)
+      ) {
+        return;
+      }
       if (nextHeaderItem) {
         headerStart.insertBefore(cityMenu, nextHeaderItem);
       } else {
@@ -287,8 +303,20 @@
   }
 
   replaceCustomChrome();
+  function loadSiteSeoInternalLinks() {
+    if (document.querySelector('script[data-site-seo-links="true"]')) {
+      return;
+    }
+
+    const script = document.createElement("script");
+    script.src = "/seo-internal-links.js";
+    script.dataset.siteSeoLinks = "true";
+    document.head.appendChild(script);
+  }
+
   function installCityNavigation() {
     addCityNavigation();
+    loadSiteSeoInternalLinks();
     window.addEventListener("resize", addCityNavigation);
     new MutationObserver(addCityNavigation).observe(document.documentElement, {
       childList: true,

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import html
 import json
+import re
 from pathlib import Path
 from urllib.parse import quote
 
@@ -179,34 +180,34 @@ CITIES = {
             ("Do you have decoration options for a Gurgaon baby function?", "Baby shower, welcome-baby and baby-function categories are available to enquire about. Mention the event format, palette and space so the team can confirm the details."),
         ],
     },
-    "jaipur": {
-        "name": "Jaipur",
-        "slug": "balloon-decoration-jaipur",
-        "hero": "haldi",
-        "eyebrow": "Occasion decor for Jaipur",
+    "chandigarh": {
+        "name": "Chandigarh",
+        "slug": "balloon-decoration-chandigarh",
+        "hero": "birthday",
+        "eyebrow": "Balloon styling in Chandigarh",
         "intro": (
-            "Make a Jaipur celebration feel considered with decoration selected for its occasion and "
-            "space. Gunzia Balloon Decor's catalogue includes birthdays, anniversaries, baby functions, "
-            "proposal setups, room decoration, venue decoration and Haldi-Mehndi styling. Enquire with "
-            "your locality, date and setup photo to confirm the arrangement."
+            "Planning a birthday, anniversary or family function in Chandigarh? Gunzia Balloon Decor "
+            "offers occasion-decoration categories for home celebrations and booked venues. Choose a "
+            "service, share the event date and setup space, and confirm the exact arrangement with the "
+            "team before booking."
         ),
         "local": (
-            "Enquiries are welcome from Mansarovar, Vaishali Nagar, Jagatpura, Malviya Nagar, C-Scheme, "
-            "Raja Park, Tonk Road, Pratap Nagar, Sanganer, Vaishali Nagar Extension, Ajmer Road and "
-            "Bani Park. For a home or event venue, share the usable area and any setup-time restrictions."
+            "Local enquiries can include Manimajra, Chandigarh Sectors 8, 9, 15, 17, 21, 22, 34, 35 "
+            "and 43, along with Panchkula and Zirakpur. Share your exact location, event date and setup "
+            "photo so the team can confirm the requested arrangement and venue access."
         ),
         "themes": [
-            "Traditional Haldi and Mehndi colour stories",
-            "Kids' birthday themes and adult milestone backdrops",
-            "Baby shower, welcome-baby and naming-function decor",
-            "Anniversary and proposal room arrangements",
-            "Venue decoration planned around the available event space",
+            "Colour-coordinated birthday backdrops",
+            "Kids' birthday themes chosen around the child's interests",
+            "Soft palettes for baby showers and welcome-baby occasions",
+            "Romantic room and proposal arrangements",
+            "Haldi and Mehndi ceremony styling",
         ],
         "services": ["birthday", "kids", "anniversary", "shower", "welcome", "baby", "room", "proposal", "venue", "haldi"],
         "faqs": [
-            ("Which Jaipur areas can I include in my enquiry?", "Jaipur enquiries can include Mansarovar, Vaishali Nagar, Jagatpura, Malviya Nagar, C-Scheme, Raja Park, Tonk Road, Pratap Nagar, Sanganer, Vaishali Nagar Extension, Ajmer Road and Bani Park. Send the exact area and date for confirmation."),
-            ("Can I enquire about traditional ceremony decoration in Jaipur?", "Haldi and Mehndi decoration is part of the current service catalogue. Share the ceremony date, preferred palette and a photo or description of the setup area."),
-            ("What details help plan a Jaipur venue setup?", "Tell us the venue area, event timing, access window and preferred decoration category. A photo of the space helps the team discuss a setup that fits the room."),
+            ("Which Chandigarh-area locations can I enquire from?", "You can enquire from Manimajra, Chandigarh Sectors 8, 9, 15, 17, 21, 22, 34, 35 and 43, Panchkula and Zirakpur. Share your exact location and event date so the team can confirm the request."),
+            ("Can I enquire about traditional ceremony decoration in Chandigarh?", "Haldi and Mehndi decoration is part of the current service catalogue. Share the ceremony date, preferred palette and a photo or description of the setup area."),
+            ("What details help plan a Chandigarh venue setup?", "Tell us the venue area, event timing, access window and preferred decoration category. A photo of the space helps the team discuss a setup that fits the room."),
         ],
     },
 }
@@ -316,53 +317,53 @@ AREA_ROWS = [
      [("Why is a map pin useful for a Manesar booking?", "Manesar covers a broad area. A precise pin lets the team verify the requested location before confirming the service and timing."),
       ("Can I enquire about venue or Haldi decor?", "Venue and Haldi-Mehndi decoration are listed services. Mention the event format, date and setup-area rules so the right option can be confirmed.")]),
 
-    ("jaipur", "Mansarovar", "balloon-decoration-mansarovar", ["kids", "birthday", "baby"],
-     "For a Mansarovar celebration, identify the main guest and occasion first: a kids' birthday, adult milestone or baby function. Then share the room or venue photo to discuss a backdrop suited to the available space.",
-     [("Can I enquire about a kids' birthday setup in Mansarovar?", "Kids' Birthday is listed in the service catalogue. Send your date, theme preference and a photo of the setup area for confirmation."),
-      ("What should I share for a baby-function booking?", "Mention the event format, date, Mansarovar location and whether the setup is for a room or venue. A photo helps clarify the usable area.")]),
-    ("jaipur", "Vaishali Nagar", "balloon-decoration-vaishali-nagar", ["anniversary", "proposal", "room"],
-     "A Vaishali Nagar anniversary or proposal enquiry is best planned around the moment you want to frame. Share the room layout, preferred palette and when the space can be accessed for decoration.",
-     [("Can I request proposal decor in Vaishali Nagar?", "Proposal Setup is a current service category. Share the reveal location, event date and access timing to confirm the arrangement."),
+    ("chandigarh", "Manimajra", "balloon-decoration-manimajra", ["kids", "birthday", "baby"],
+     "For a Manimajra celebration, identify the main guest and occasion first: a kids' birthday, adult milestone or baby function. Then share the room or venue photo to discuss a backdrop suited to the available space.",
+     [("Can I enquire about a kids' birthday setup in Manimajra?", "Kids' Birthday is listed in the service catalogue. Send your date, theme preference and a photo of the setup area for confirmation."),
+      ("What should I share for a baby-function booking?", "Mention the event format, date, Manimajra location and whether the setup is for a room or venue. A photo helps clarify the usable area.")]),
+    ("chandigarh", "Panchkula", "balloon-decoration-panchkula", ["anniversary", "proposal", "room"],
+     "A Panchkula anniversary or proposal enquiry is best planned around the moment you want to frame. Share the room layout, preferred palette and when the space can be accessed for decoration.",
+     [("Can I request proposal decor in Panchkula?", "Proposal Setup is a current service category. Share the reveal location, event date and access timing to confirm the arrangement."),
       ("Can anniversary decor be coordinated with room colours?", "Yes. Include a room photo and colour preferences in your enquiry so the team can discuss a coordinated option.")]),
-    ("jaipur", "Jagatpura", "balloon-decoration-jagatpura", ["shower", "welcome", "baby"],
-     "For Jagatpura baby celebrations, distinguish between a shower, a welcome-baby moment and a naming function when you enquire. The service category, event format and setup-area photo together make the request clearer.",
-     [("Which baby decoration categories can I enquire about in Jagatpura?", "Baby Shower, Baby Welcome and Baby Functions are listed separately. Tell us which celebration you are planning and share its date and location."),
+    ("chandigarh", "Sector 8", "balloon-decoration-sector-8-chandigarh", ["shower", "welcome", "baby"],
+     "For Sector 8 baby celebrations, distinguish between a shower, a welcome-baby moment and a naming function when you enquire. The service category, event format and setup-area photo together make the request clearer.",
+     [("Which baby decoration categories can I enquire about in Sector 8?", "Baby Shower, Baby Welcome and Baby Functions are listed separately. Tell us which celebration you are planning and share its date and location."),
       ("Can the setup be arranged in a small room?", "Share a wide photo and approximate usable wall area. The team can discuss an arrangement based on the space and confirm what is feasible.")]),
-    ("jaipur", "Malviya Nagar", "balloon-decoration-malviya-nagar", ["venue", "birthday", "premium"],
-     "A Malviya Nagar birthday enquiry can range from a single backdrop to a more complete party setup. Tell us the guest occasion, venue type and desired scale, then attach a photo of the event area.",
-     [("Can I ask for venue decoration in Malviya Nagar?", "Venue Decoration is in the active catalogue. Share the date, venue rules and setup-area photo to confirm the request."),
+    ("chandigarh", "Sector 9", "balloon-decoration-sector-9-chandigarh", ["venue", "birthday", "premium"],
+     "A Sector 9 birthday enquiry can range from a single backdrop to a more complete party setup. Tell us the guest occasion, venue type and desired scale, then attach a photo of the event area.",
+     [("Can I ask for venue decoration in Sector 9?", "Venue Decoration is in the active catalogue. Share the date, venue rules and setup-area photo to confirm the request."),
       ("How do I choose between birthday and premium setup?", "Describe the event and the scale you want. The team can point you to the relevant Adult Birthday, Kids' Birthday or Premium Party Setup category.")]),
-    ("jaipur", "C-Scheme", "balloon-decoration-c-scheme-jaipur", ["venue", "anniversary", "proposal"],
-     "For a C-Scheme enquiry, clarify whether decoration is for a room or an event venue before discussing the theme. Venue policies, access timing and the exact display area can shape what is possible.",
-     [("What should a C-Scheme venue enquiry include?", "Send the event date, venue decoration policy, access window and a photo of the event area. The team can then verify the requested venue setup."),
+    ("chandigarh", "Sector 15", "balloon-decoration-sector-15-chandigarh", ["venue", "anniversary", "proposal"],
+     "For a Sector 15 enquiry, clarify whether decoration is for a room or an event venue before discussing the theme. Venue policies, access timing and the exact display area can shape what is possible.",
+     [("What should a Sector 15 venue enquiry include?", "Send the event date, venue decoration policy, access window and a photo of the event area. The team can then verify the requested venue setup."),
       ("Can I request anniversary or proposal styling?", "Both Anniversary Decor and Proposal Setup appear in the service catalogue. Include the room or venue details and preferred palette in your enquiry.")]),
-    ("jaipur", "Raja Park", "balloon-decoration-raja-park", ["haldi", "baby", "venue"],
-     "A Raja Park family-function enquiry can begin with Haldi-Mehndi decor or a baby-function setup. Mention whether the decoration is for a ceremony area or a venue so the service and space requirements are clear.",
-     [("Can I enquire about Haldi decoration in Raja Park?", "Haldi and Mehndi decoration is a current catalogue service. Share your date, preferred colours and setup-area photo for confirmation."),
+    ("chandigarh", "Sector 17", "balloon-decoration-sector-17-chandigarh", ["haldi", "baby", "venue"],
+     "A Sector 17 family-function enquiry can begin with Haldi-Mehndi decor or a baby-function setup. Mention whether the decoration is for a ceremony area or a venue so the service and space requirements are clear.",
+     [("Can I enquire about Haldi decoration in Sector 17?", "Haldi and Mehndi decoration is a current catalogue service. Share your date, preferred colours and setup-area photo for confirmation."),
       ("Is baby-function decoration also available here?", "Baby Functions is listed in the catalogue. Tell us the event format and location so the team can confirm the requested arrangement.")]),
-    ("jaipur", "Tonk Road", "balloon-decoration-tonk-road", ["venue", "birthday", "shower"],
-     "For Tonk Road bookings, send the precise venue or home location with the occasion and date. If the event is at a venue, include its setup window so decoration planning can account for the permitted access time.",
-     [("Can I ask about a venue birthday setup on Tonk Road?", "Venue Decoration and Birthday Decoration are listed services. Share the event space, date and venue access rules to confirm the request."),
-      ("What details help with a baby-shower enquiry?", "Include the preferred palette, event date, Tonk Road location and a wide photo of the setup area.")]),
-    ("jaipur", "Pratap Nagar", "balloon-decoration-pratap-nagar", ["kids", "welcome", "birthday"],
-     "A Pratap Nagar enquiry should identify whether the celebration is a children's birthday or a baby welcome before selecting references. Share the intended backdrop and available floor clearance to help discuss guest flow.",
-     [("Can I enquire about welcome-baby decor in Pratap Nagar?", "Welcome Baby is a service category in the current catalogue. Send the date, location and setup photo to confirm details."),
+    ("chandigarh", "Sector 21", "balloon-decoration-sector-21-chandigarh", ["venue", "birthday", "shower"],
+     "For Sector 21 bookings, send the precise venue or home location with the occasion and date. If the event is at a venue, include its setup window so decoration planning can account for the permitted access time.",
+     [("Can I ask about a venue birthday setup in Sector 21?", "Venue Decoration and Birthday Decoration are listed services. Share the event space, date and venue access rules to confirm the request."),
+      ("What details help with a baby-shower enquiry?", "Include the preferred palette, event date, Sector 21 location and a wide photo of the setup area.")]),
+    ("chandigarh", "Sector 22", "balloon-decoration-sector-22-chandigarh", ["kids", "welcome", "birthday"],
+     "A Sector 22 enquiry should identify whether the celebration is a children's birthday or a baby welcome before selecting references. Share the intended backdrop and available floor clearance to help discuss guest flow.",
+     [("Can I enquire about welcome-baby decor in Sector 22?", "Welcome Baby is a service category in the current catalogue. Send the date, location and setup photo to confirm details."),
       ("What helps plan a kids' birthday backdrop?", "Tell us the theme, backdrop width and where guests will gather. A photo showing the full wall and floor area makes the layout clearer.")]),
-    ("jaipur", "Sanganer", "balloon-decoration-sanganer", ["haldi", "birthday", "baby"],
-     "For Sanganer, share an exact location pin along with the event type; a precise address helps distinguish the intended setup point. Add the function-area photo and any timing constraints to your enquiry.",
-     [("Why should I send an exact Sanganer location?", "An exact pin helps confirm where the booking is requested. Include it with your date and service choice so the team can check the details."),
+    ("chandigarh", "Sector 34", "balloon-decoration-sector-34-chandigarh", ["haldi", "birthday", "baby"],
+     "For Sector 34, share an exact location pin along with the event type; a precise address helps distinguish the intended setup point. Add the function-area photo and any timing constraints to your enquiry.",
+     [("Why should I send an exact Sector 34 location?", "An exact pin helps confirm where the booking is requested. Include it with your date and service choice so the team can check the details."),
       ("Can I ask for a traditional ceremony setup?", "Haldi and Mehndi decoration is listed in the catalogue. Share your colour preferences and the usable ceremony area for confirmation.")]),
-    ("jaipur", "Vaishali Nagar Extension", "balloon-decoration-vaishali-nagar-extension", ["anniversary", "kids", "room"],
-     "For Vaishali Nagar Extension, include the precise location in your first message and say whether the event is a room celebration or a larger gathering. That distinction helps direct your enquiry to anniversary, birthday or room decoration.",
-     [("Can I enquire from Vaishali Nagar Extension?", "Yes, this is a confirmed enquiry area. Send your exact location, event date and requested service so the team can confirm booking details."),
+    ("chandigarh", "Sector 35", "balloon-decoration-sector-35-chandigarh", ["anniversary", "kids", "room"],
+     "For Sector 35, include the precise location in your first message and say whether the event is a room celebration or a larger gathering. That distinction helps direct your enquiry to anniversary, birthday or room decoration.",
+     [("Can I enquire from Sector 35?", "Yes, this is a confirmed enquiry area. Send your exact location, event date and requested service so the team can confirm booking details."),
       ("Which photo is most helpful for a room setup?", "Send a wide view from the entrance or opposite wall that shows the decoration area and surrounding furniture.")]),
-    ("jaipur", "Ajmer Road", "balloon-decoration-ajmer-road", ["venue", "proposal", "birthday"],
-     "Ajmer Road covers a long corridor, so include a map pin or nearby venue name rather than only the road. State whether you need venue decor, a birthday backdrop or a proposal setup and share a picture of the event space.",
-     [("How do I request decoration along Ajmer Road?", "Share an exact pin or venue name, event date and service category. This helps the team confirm the intended location and setup."),
+    ("chandigarh", "Sector 43", "balloon-decoration-sector-43-chandigarh", ["venue", "proposal", "birthday"],
+     "For Sector 43, include the exact sector or venue name along with the event date. State whether you need venue decor, a birthday backdrop or a proposal setup, and share a picture of the event space.",
+     [("How do I request decoration in Sector 43?", "Share an exact sector or venue name, event date and service category. This helps the team confirm the intended location and setup."),
       ("Can I ask about proposal decoration at a venue?", "Proposal Setup is in the catalogue. Include the venue's access rules, reveal area and preferred timing so the request can be checked.")]),
-    ("jaipur", "Bani Park", "balloon-decoration-bani-park", ["anniversary", "shower", "venue"],
-     "For Bani Park, decide whether the gathering calls for a room-focused display or a venue arrangement before sending references. A photo of the chosen wall or function area helps the team discuss appropriate scale.",
-     [("Can I enquire about anniversary decor in Bani Park?", "Anniversary decoration is available in the service catalogue. Send your date, Bani Park location and room or venue photo for confirmation."),
+    ("chandigarh", "Zirakpur", "balloon-decoration-zirakpur", ["anniversary", "shower", "venue"],
+     "For Zirakpur, decide whether the gathering calls for a room-focused display or a venue arrangement before sending references. A photo of the chosen wall or function area helps the team discuss appropriate scale.",
+     [("Can I enquire about anniversary decor in Zirakpur?", "Anniversary decoration is available in the service catalogue. Send your date, Zirakpur location and room or venue photo for confirmation."),
       ("What should I include for a baby-shower booking?", "Mention the event date, preferred colour palette, exact location and setup-area photo. Add any access instructions if the event is at a venue.")]),
 ]
 
@@ -628,6 +629,29 @@ def area_page(row: tuple) -> str:
     return body
 
 
+def sitemap_urls() -> list[str]:
+    urls = {BASE_URL + "/"}
+    for path in ROOT.rglob("*.html"):
+        source = path.read_text(encoding="utf-8", errors="ignore")
+        if re.search(r'<meta\s+name=["\']robots["\']\s+content=["\']noindex', source, re.I):
+            continue
+        canonical = re.search(
+            r'<link\b[^>]*\brel=["\']canonical["\'][^>]*\bhref=["\']([^"\']+)',
+            source,
+            re.I,
+        )
+        if not canonical:
+            continue
+        url = canonical.group(1).strip()
+        if url in {"index.htm", "index.html", "./index.htm", "./index.html"}:
+            url = BASE_URL + "/"
+        elif url.startswith("/"):
+            url = BASE_URL + url
+        if url.startswith(BASE_URL):
+            urls.add(url)
+    return [BASE_URL + "/"] + sorted(urls - {BASE_URL + "/"})
+
+
 def main() -> None:
     for service in SERVICES:
         image_asset(service)
@@ -642,13 +666,7 @@ def main() -> None:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(area_page(row), encoding="utf-8")
 
-    urls = [
-        f"{BASE_URL}/{city['slug']}/"
-        for city in CITIES.values()
-    ] + [
-        BASE_URL + area_url(row[0], row[2])
-        for row in AREA_ROWS
-    ]
+    urls = sitemap_urls()
     url_entries = "".join(f"  <url><loc>{esc(url)}</loc></url>\n" for url in urls)
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
