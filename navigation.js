@@ -30,111 +30,33 @@
     Blogs: "/blog.html",
   };
 
-  function replaceCustomChrome() {
-    const oldHeader = document.querySelector("header.site-header");
-    if (!oldHeader) {
+  function attachMenuBehaviour(header) {
+    var menu = header.querySelector(".mmf-home-menu");
+    var backdrop = header.querySelector(".mmf-home-menu-backdrop");
+    var toggle = header.querySelector(".mmf-home-menu-toggle");
+    if (!menu || !backdrop || !toggle) {
       return;
     }
-
-    const header = document.createElement("header");
-    header.className = "mmf-home-header";
-    header.innerHTML = `
-      <div class="mmf-home-header-row">
-        <div class="mmf-home-header-start">
-          <button class="mmf-home-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-          </button>
-        </div>
-        <a class="mmf-home-brand" href="/" aria-label="Gunzia Balloon Decor home">
-          <img src="/gunzialogo1.jpeg" alt="Gunzia Balloon Decor">
-        </a>
-        <nav class="nav-links mmf-home-nav-links" aria-label="Main navigation">
-          <a class="mmf-home-nav-link" href="/">Home</a>
-          <details class="mmf-home-more">
-            <summary class="mmf-home-nav-link">More</summary>
-            <div class="mmf-home-more-dropdown">
-              <a href="/shop/AdultBirthday.html?cid=5926762">Explore Decor Options</a>
-              <a href="/p/partyplanner.html">Party Planning</a>
-              <a href="/faq.html">FAQ's</a>
-              <a href="/refund.html">Cancellation and Refund</a>
-              <a href="/p/aboutus.html">About Us</a>
-              <a href="/blog.html">Blogs</a>
-            </div>
-          </details>
-        </nav>
-        <div class="mmf-home-header-actions">
-          <a href="https://wa.me/918302151144?text=Hi%2C%20I%20am%20on%20your%20website.%20Pls%20connect." aria-label="WhatsApp Gunzia Balloon Decor">
-            <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M24.5 14a10.7 10.7 0 0 1-15.8 9.3l-5.2 1.4 1.7-5A10.7 10.7 0 1 1 24.5 14Z"/><path d="M10 9.2c.4-.7.8-.6 1.2-.6.3 0 .5 0 .7.5l.8 1.8c.1.3.1.5-.1.7l-.7.8c-.2.2-.2.4 0 .7.6 1 1.5 1.8 2.5 2.3.3.1.5.1.7-.1l.9-1c.2-.2.4-.2.7-.1l1.8.9c.3.2.4.3.4.6-.1.9-.5 1.6-1.2 2-.8.5-1.8.5-3.1 0-2.7-1-4.9-3-5.8-5.1-.6-1.3-.5-2.5.1-3.4Z"/></svg>
-          </a>
-          <a href="tel:+918302151144" aria-label="Call Gunzia Balloon Decor">
-            <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M8 3.8 5.3 4c-1 .1-1.8 1-1.7 2 .8 10.2 8.2 17.6 18.4 18.4 1 .1 1.9-.7 2-1.7l.2-2.7c.1-.8-.4-1.5-1.2-1.7l-4-1.1c-.6-.2-1.3 0-1.7.5l-1.6 1.6a15.7 15.7 0 0 1-6.7-6.7l1.6-1.6c.5-.4.7-1.1.5-1.7l-1.1-4c-.2-.8-.9-1.3-1.7-1.2Z"/></svg>
-          </a>
-        </div>
-      </div>
-    `;
-
-    const menu = document.createElement("nav");
-    menu.className = "mmf-home-menu";
-    menu.setAttribute("aria-label", "Main navigation");
-    menu.hidden = true;
-    menu.innerHTML = `
-      <button class="mmf-home-menu-close" type="button" aria-label="Close menu">×</button>
-      <a class="mmf-home-menu-home" href="/">Home</a>
-      <h2>Explore Decor Options</h2>
-      <div class="mmf-home-menu-services"></div>
-      <div class="mmf-home-menu-pages">
-        <a href="/faq.html">FAQs</a>
-        <a href="/blog.html">Blogs</a>
-        <a href="/p/aboutus.html">About Us</a>
-        <a href="/refund.html">Cancellation and Refund</a>
-      </div>
-    `;
-    Object.keys(services).forEach(function (name) {
-      const service = services[name];
-      const link = document.createElement("a");
-      link.href = "/shop/" + service.slug + ".html?cid=" + service.cid;
-      link.textContent = name;
-      menu.querySelector(".mmf-home-menu-services").appendChild(link);
-    });
-
-    const backdrop = document.createElement("button");
-    backdrop.className = "mmf-home-menu-backdrop";
-    backdrop.type = "button";
-    backdrop.setAttribute("aria-label", "Close menu");
-    backdrop.hidden = true;
-
-    header.appendChild(menu);
-    header.appendChild(backdrop);
-    oldHeader.replaceWith(header);
-
-    const toggle = header.querySelector(".mmf-home-menu-toggle");
     function setMenuOpen(open) {
       toggle.setAttribute("aria-expanded", String(open));
       toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
       menu.hidden = !open;
       backdrop.hidden = !open;
     }
-    toggle.addEventListener("click", function () {
-      setMenuOpen(menu.hidden);
-    });
-    menu.querySelector(".mmf-home-menu-close").addEventListener("click", function () {
-      setMenuOpen(false);
-    });
-    backdrop.addEventListener("click", function () {
-      setMenuOpen(false);
-    });
+    toggle.addEventListener("click", function () { setMenuOpen(menu.hidden); });
+    var closeBtn = menu.querySelector(".mmf-home-menu-close");
+    if (closeBtn) closeBtn.addEventListener("click", function () { setMenuOpen(false); });
+    backdrop.addEventListener("click", function () { setMenuOpen(false); });
     menu.addEventListener("click", function (event) {
-      if (event.target.closest("a")) {
-        setMenuOpen(false);
-      }
+      if (event.target.closest("a")) { setMenuOpen(false); }
     });
     document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") {
-        setMenuOpen(false);
-      }
+      if (event.key === "Escape") { setMenuOpen(false); }
     });
+  }
 
-    const oldFooter =
+  function buildFooterAndContactBar() {
+    var oldFooter =
       document.querySelector("footer.site-footer") || document.querySelector("body > footer");
     if (oldFooter) {
       const footer = document.createElement("footer");
@@ -191,6 +113,27 @@
     }
 
     const navLinks = header.querySelector(".nav-links");
+    if (navLinks) {
+      navLinks.querySelectorAll("details").forEach(function (item) {
+        const summary = item.querySelector(":scope > summary");
+        if (!summary) return;
+        const label = summary.textContent.trim();
+        if (label === "Explore Decor Options") {
+          item.classList.add("mmf-explore-menu");
+        } else if (label === "More") {
+          item.classList.add("mmf-more-menu");
+        }
+        if (!item.dataset.mmfDropdownBound) {
+          item.dataset.mmfDropdownBound = "true";
+          item.addEventListener("toggle", function () {
+            if (!item.open) return;
+            navLinks.querySelectorAll("details").forEach(function (other) {
+              if (other !== item) other.open = false;
+            });
+          });
+        }
+      });
+    }
     const homeHeaderRow = header.querySelector(".mmf-home-header-row");
     const headerRow =
       homeHeaderRow ||
@@ -282,7 +225,7 @@
     const cityMenu = document.createElement("details");
     cityMenu.className = "mmf-city-menu";
     const label = document.createElement("summary");
-    label.textContent = "City";
+    label.textContent = "Cities";
     cityMenu.appendChild(label);
 
     const cityLinks = document.createElement("nav");
@@ -302,7 +245,6 @@
     placeCityMenu(cityMenu);
   }
 
-  replaceCustomChrome();
   function loadSiteSeoInternalLinks() {
     if (document.querySelector('script[data-site-seo-links="true"]')) {
       return;

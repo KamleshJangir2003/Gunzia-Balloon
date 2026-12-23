@@ -704,19 +704,18 @@ header .mmf-city-header-row > .mmf-city-header-start {
   top: 0;
   z-index: 50;
   width: 100%;
-  border-bottom: 1px solid #111c361f;
+  border: 1px solid #111c361f;
   background: #fff;
-  box-shadow: 0 2px 8px #1111110a;
   font-family: Inter, Arial, sans-serif;
 }
 
 .mmf-home-header-row {
   display: grid;
-  min-height: 84px;
+  min-height: 68px;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 16px;
-  padding: 8px clamp(16px, 4vw, 40px);
+  padding: 20px clamp(16px, 4vw, 40px);
 }
 
 .mmf-home-header-start {
@@ -797,13 +796,55 @@ header .mmf-city-header-row > .mmf-city-header-start {
   left: 0;
   z-index: 70;
   display: grid;
-  min-width: 220px;
-  overflow: hidden;
+  width: min(720px, calc(100vw - 32px));
+  max-height: calc(100vh - 120px);
+  grid-template-columns: minmax(0, 1fr) 180px;
+  gap: 16px;
+  overflow: auto;
   border: 1px solid #eadcc4;
   border-radius: 12px;
-  padding: 5px;
+  padding: 14px;
   background: #fff;
   box-shadow: 0 10px 28px #30271d24;
+}
+
+.mmf-more-menu .mmf-home-more-dropdown {
+  right: 0;
+  left: auto;
+  width: 260px;
+  grid-template-columns: 1fr;
+  gap: 0;
+}
+
+.mmf-more-menu .mmf-home-more-pages {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.mmf-explore-menu .mmf-home-more-dropdown {
+  width: min(720px, calc(100vw - 32px));
+  grid-template-columns: minmax(0, 1fr) 180px;
+}
+
+.mmf-home-more-section h2 {
+  margin: 0 0 8px;
+  color: #805100;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.mmf-home-more-services {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+}
+
+.mmf-home-more-pages {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-left: 1px solid #eee6d8;
+  padding-left: 12px;
 }
 
 .mmf-home-more-dropdown a {
