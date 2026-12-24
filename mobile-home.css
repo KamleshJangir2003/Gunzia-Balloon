@@ -1,0 +1,158 @@
+@media screen and (max-width: 767px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  body {
+    padding-bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  }
+
+  #__next,
+  .preHome-page,
+  #page-builder-view {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  header > div:first-child > div:first-child {
+    box-sizing: border-box;
+    min-height: 64px !important;
+    gap: 8px !important;
+    padding: 8px 12px !important;
+  }
+
+  header > div:first-child > div:first-child > :first-child,
+  header > div:first-child > div:first-child > :nth-child(2),
+  header > div:first-child > div:first-child > :last-child {
+    max-width: none !important;
+    min-width: 0;
+  }
+
+  header > div:first-child > div:first-child > :first-child {
+    flex: 0 0 auto !important;
+    overflow: visible !important;
+  }
+
+  header > div:first-child > div:first-child > :first-child > div > div {
+    width: 64px !important;
+    height: auto !important;
+  }
+
+  header > div:first-child > div:first-child > :nth-child(2) {
+    flex: 0 1 auto !important;
+  }
+
+  header > div:first-child > div:first-child > :last-child {
+    flex: 0 0 auto !important;
+    gap: 8px !important;
+  }
+
+  header > div:first-child > div:first-child > :last-child > .tw-flex {
+    gap: 8px !important;
+  }
+
+  header img {
+    width: 64px !important;
+    height: auto !important;
+  }
+
+  header .nav-links {
+    gap: 2px !important;
+  }
+
+  header .nav-links > div {
+    margin: 0 2px !important;
+    font-size: 12px !important;
+  }
+
+  header .nav-links > div > div:first-child {
+    padding: 4px !important;
+  }
+
+  header .nav-links p {
+    font-size: 12px !important;
+  }
+
+  #page-builder-view .widgetContainer,
+  #page-builder-view .image-container,
+  #page-builder-view .ql-editor {
+    min-width: 0;
+    max-width: 100%;
+  }
+
+  #page-builder-view .listPresentationContainer > section {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding-right: 12px !important;
+    padding-left: 12px !important;
+  }
+
+  #page-builder-view .section {
+    box-sizing: border-box;
+    margin-bottom: 30px;
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  #page-builder-view .section h2 {
+    font-size: clamp(18px, 5vw, 21px);
+    line-height: 1.3;
+    margin-bottom: 8px;
+  }
+
+  #page-builder-view .section:first-of-type h2 {
+    padding-top: 16px;
+  }
+
+  #page-builder-view .section p {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 16px;
+  }
+
+  #page-builder-view .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 12px;
+    row-gap: 20px;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  #page-builder-view .category-box {
+    min-width: 0;
+  }
+
+  #page-builder-view .img-wrap {
+    width: 100%;
+    max-width: 160px;
+    border-radius: 18px;
+  }
+
+  #page-builder-view .cat-title {
+    margin-top: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  #page-builder-view .cat-sub {
+    font-size: 14px;
+    line-height: 1.3;
+  }
+
+  #page-builder-view .widget-Image .widgetContainer > img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .floating-buttons {
+    right: 0;
+    width: auto !important;
+    box-sizing: border-box;
+    padding: 10px 12px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+}
