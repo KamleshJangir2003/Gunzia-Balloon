@@ -1,4 +1,7 @@
 (function () {
+  const siteBasePath = location.hostname.endsWith(".github.io") ? "/Gunzia-Balloon" : "";
+  const sitePath = (path) => siteBasePath + path;
+
   function isBrandLogo(image) {
       return (
         /gunzialogo1\.jpeg/i.test(image.getAttribute("src") || "") ||
@@ -47,11 +50,11 @@
 
       const logoLink = document.createElement("a");
       logoLink.className = "site-footer-brand-logo";
-      logoLink.href = "/";
+      logoLink.href = sitePath("/");
       logoLink.setAttribute("aria-label", "Gunzia Balloon Decor home");
 
       const logo = document.createElement("img");
-      logo.src = "/gunzialogo1.jpeg";
+      logo.src = sitePath("/gunzialogo1.jpeg");
       logo.alt = "Gunzia Balloon Decor";
       logo.loading = "lazy";
       logo.decoding = "async";

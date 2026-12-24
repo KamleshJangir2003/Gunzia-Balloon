@@ -8,6 +8,8 @@ from urllib.parse import quote
 
 from PIL import Image
 
+from site_paths import rebase_html_paths
+
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE_URL = "https://www.memoriesmakingfactory.com"
@@ -659,12 +661,18 @@ def main() -> None:
     for city_key, city in CITIES.items():
         target = ROOT / city["slug"] / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(city_page(city_key), encoding="utf-8")
+        target.write_text(
+            rebase_html_paths(city_page(city_key), target),
+            encoding="utf-8",
+        )
 
     for row in AREA_ROWS:
         target = ROOT / CITIES[row[0]]["slug"] / row[2] / "index.html"
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_text(area_page(row), encoding="utf-8")
+        target.write_text(
+            rebase_html_paths(area_page(row), target),
+            encoding="utf-8",
+        )
 
     urls = sitemap_urls()
     url_entries = "".join(f"  <url><loc>{esc(url)}</loc></url>\n" for url in urls)

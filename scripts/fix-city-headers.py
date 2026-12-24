@@ -6,6 +6,8 @@ Replaces the simple <header class="site-header"> with the full mmf-home-header.
 import os
 import re
 
+from site_paths import rebase_html_paths
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 CITY_DIRS = [
@@ -123,7 +125,10 @@ def fix_file(filepath):
     if 'class="site-header"' not in content and 'class="mmf-home-header"' not in content:
         return False
 
-    new_content = OLD_HEADER_PATTERN.sub(NEW_HEADER, content)
+    new_content = rebase_html_paths(
+        OLD_HEADER_PATTERN.sub(NEW_HEADER, content),
+        filepath,
+    )
 
     if new_content == content:
         return False

@@ -1,4 +1,6 @@
 (function () {
+  const siteBasePath = location.hostname.endsWith(".github.io") ? "/Gunzia-Balloon" : "";
+  const sitePath = (path) => siteBasePath + path;
   const sourceSite = "https://www.memoriesmakingfactory.com";
   const services = {
     "Adult Birthday": { slug: "AdultBirthday", cid: "5926762" },
@@ -29,30 +31,228 @@
     Blog: "/blog.html",
     Blogs: "/blog.html",
   };
+  const cities = [
+    {
+      name: "Faridabad",
+      slug: "balloon-decoration-faridabad",
+      areas: [
+        ["Ballabgarh", "balloon-decoration-ballabgarh"],
+        ["NIT Faridabad", "balloon-decoration-nit-faridabad"],
+        ["Old Faridabad", "balloon-decoration-old-faridabad"],
+        ["Sector 15, Faridabad", "balloon-decoration-sector-15-faridabad"],
+        ["Sector 16, Faridabad", "balloon-decoration-sector-16-faridabad"],
+        ["Sector 21, Faridabad", "balloon-decoration-sector-21-faridabad"],
+        ["Sector 28, Faridabad", "balloon-decoration-sector-28-faridabad"],
+        ["Sector 37, Faridabad", "balloon-decoration-sector-37-faridabad"],
+        ["Greater Faridabad", "balloon-decoration-greater-faridabad"],
+        ["Neharpar", "balloon-decoration-neharpar"],
+        ["Surajkund", "balloon-decoration-surajkund"],
+        ["Greenfield Colony", "balloon-decoration-greenfield-colony"],
+      ],
+    },
+    {
+      name: "Gurgaon",
+      slug: "balloon-decoration-gurgaon",
+      areas: [
+        ["DLF Phase 1", "balloon-decoration-dlf-phase-1"],
+        ["DLF Phase 2", "balloon-decoration-dlf-phase-2"],
+        ["DLF Phase 3", "balloon-decoration-dlf-phase-3"],
+        ["DLF Phase 4", "balloon-decoration-dlf-phase-4"],
+        ["DLF Phase 5", "balloon-decoration-dlf-phase-5"],
+        ["Golf Course Road", "balloon-decoration-golf-course-road"],
+        ["Sohna Road", "balloon-decoration-sohna-road"],
+        ["Sector 49, Gurgaon", "balloon-decoration-sector-49-gurgaon"],
+        ["Sector 50, Gurgaon", "balloon-decoration-sector-50-gurgaon"],
+        ["Sector 56, Gurgaon", "balloon-decoration-sector-56-gurgaon"],
+        ["Sector 57, Gurgaon", "balloon-decoration-sector-57-gurgaon"],
+        ["Palam Vihar", "balloon-decoration-palam-vihar"],
+        ["Manesar", "balloon-decoration-manesar"],
+      ],
+    },
+    {
+      name: "Chandigarh",
+      slug: "balloon-decoration-chandigarh",
+      areas: [
+        ["Manimajra", "balloon-decoration-manimajra"],
+        ["Panchkula", "balloon-decoration-panchkula"],
+        ["Sector 8, Chandigarh", "balloon-decoration-sector-8-chandigarh"],
+        ["Sector 9, Chandigarh", "balloon-decoration-sector-9-chandigarh"],
+        ["Sector 15, Chandigarh", "balloon-decoration-sector-15-chandigarh"],
+        ["Sector 17, Chandigarh", "balloon-decoration-sector-17-chandigarh"],
+        ["Sector 21, Chandigarh", "balloon-decoration-sector-21-chandigarh"],
+        ["Sector 22, Chandigarh", "balloon-decoration-sector-22-chandigarh"],
+        ["Sector 34, Chandigarh", "balloon-decoration-sector-34-chandigarh"],
+        ["Sector 35, Chandigarh", "balloon-decoration-sector-35-chandigarh"],
+        ["Sector 43, Chandigarh", "balloon-decoration-sector-43-chandigarh"],
+        ["Zirakpur", "balloon-decoration-zirakpur"],
+      ],
+    },
+  ];
 
   function attachMenuBehaviour(header) {
     var menu = header.querySelector(".mmf-home-menu");
     var backdrop = header.querySelector(".mmf-home-menu-backdrop");
     var toggle = header.querySelector(".mmf-home-menu-toggle");
-    if (!menu || !backdrop || !toggle) {
+    if (!menu || !backdrop || !toggle || toggle.dataset.mmfMenuBound === "true") {
       return;
     }
+    toggle.dataset.mmfMenuBound = "true";
+    var closeTimer = 0;
+    var bodyOverflow = document.body.style.overflow;
+    var isOpen = false;
+
+    function finishClose() {
+      if (isOpen) return;
+      menu.hidden = true;
+      backdrop.hidden = true;
+      document.body.style.overflow = bodyOverflow;
+    }
+
     function setMenuOpen(open) {
+      if (isOpen === open) return;
+      isOpen = open;
+      window.clearTimeout(closeTimer);
       toggle.setAttribute("aria-expanded", String(open));
       toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-      menu.hidden = !open;
-      backdrop.hidden = !open;
+      menu.setAttribute("aria-hidden", String(!open));
+      if (open) {
+        menu.hidden = false;
+        backdrop.hidden = false;
+        document.body.style.overflow = "hidden";
+        window.requestAnimationFrame(function () {
+          if (!isOpen) return;
+          menu.classList.add("is-open");
+          backdrop.classList.add("is-open");
+          var closeBtn = menu.querySelector(".mmf-home-menu-close");
+          if (closeBtn) closeBtn.focus();
+        });
+        return;
+      }
+
+      menu.classList.remove("is-open");
+      backdrop.classList.remove("is-open");
+      if (document.activeElement && menu.contains(document.activeElement)) {
+        toggle.focus();
+      }
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        finishClose();
+      } else {
+        closeTimer = window.setTimeout(finishClose, 240);
+      }
     }
-    toggle.addEventListener("click", function () { setMenuOpen(menu.hidden); });
+    menu.addEventListener("transitionend", function (event) {
+      if (event.target === menu && event.propertyName === "transform") finishClose();
+    });
+    toggle.addEventListener("click", function () { setMenuOpen(!isOpen); });
     var closeBtn = menu.querySelector(".mmf-home-menu-close");
     if (closeBtn) closeBtn.addEventListener("click", function () { setMenuOpen(false); });
     backdrop.addEventListener("click", function () { setMenuOpen(false); });
     menu.addEventListener("click", function (event) {
-      if (event.target.closest("a")) { setMenuOpen(false); }
+      if (event.target.closest("a")) setMenuOpen(false);
     });
-    document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") { setMenuOpen(false); }
+    header.addEventListener("keydown", function (event) {
+      if (event.key === "Escape" && isOpen) setMenuOpen(false);
     });
+  }
+
+  function addAreaLinks(container, city) {
+    city.areas.forEach(function (area) {
+      const link = document.createElement("a");
+      link.href = sitePath("/" + city.slug + "/" + area[1] + "/");
+      link.textContent = area[0];
+      container.appendChild(link);
+    });
+  }
+
+  function addMobileCityLinks(menu) {
+    if (menu.querySelector(".mmf-home-menu-cities")) return;
+    const section = document.createElement("section");
+    section.className = "mmf-home-menu-cities";
+    const heading = document.createElement("h2");
+    heading.textContent = "Cities";
+    section.appendChild(heading);
+
+    cities.forEach(function (city) {
+      const group = document.createElement("details");
+      group.className = "mmf-home-menu-city";
+      const summary = document.createElement("summary");
+      summary.textContent = city.name;
+      group.appendChild(summary);
+
+      const cityLink = document.createElement("a");
+      cityLink.href = sitePath("/" + city.slug + "/");
+      cityLink.textContent = "All " + city.name;
+      group.appendChild(cityLink);
+
+      const areas = document.createElement("div");
+      areas.className = "mmf-home-menu-city-areas";
+      addAreaLinks(areas, city);
+      group.appendChild(areas);
+      section.appendChild(group);
+    });
+
+    menu.appendChild(section);
+  }
+
+  function createMobileMenu(header) {
+    let menu = header.querySelector(".mmf-home-menu");
+    if (menu) {
+      addMobileCityLinks(menu);
+      return menu;
+    }
+
+    header.classList.add("mmf-injected-menu-header");
+    const toggle = document.createElement("button");
+    toggle.className = "mmf-home-menu-toggle mmf-injected-menu-toggle";
+    toggle.type = "button";
+    toggle.setAttribute("aria-label", "Open menu");
+    toggle.setAttribute("aria-expanded", "false");
+    toggle.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>';
+    header.appendChild(toggle);
+
+    menu = document.createElement("nav");
+    menu.className = "mmf-home-menu";
+    menu.setAttribute("aria-label", "Main navigation");
+    menu.hidden = true;
+    menu.innerHTML =
+      '<button class="mmf-home-menu-close" type="button" aria-label="Close menu">×</button>' +
+      '<a class="mmf-home-menu-home" href="' + sitePath("/") + '">Home</a>' +
+      '<h2>Explore Decor Options</h2>';
+    const serviceLinks = document.createElement("div");
+    serviceLinks.className = "mmf-home-menu-services";
+    Object.keys(services).forEach(function (name) {
+      const service = services[name];
+      const link = document.createElement("a");
+      link.href = sitePath("/shop/" + service.slug + ".html?cid=" + service.cid);
+      link.textContent = name;
+      serviceLinks.appendChild(link);
+    });
+    menu.appendChild(serviceLinks);
+
+    const pages = document.createElement("div");
+    pages.className = "mmf-home-menu-pages";
+    const plannerLink = document.createElement("a");
+    plannerLink.href = sitePath("/p/partyplanner.html");
+    plannerLink.textContent = "Party Planning";
+    pages.appendChild(plannerLink);
+    Object.keys(customPages).forEach(function (name) {
+      if (name === "Blogs") return;
+      const link = document.createElement("a");
+      link.href = sitePath(customPages[name]);
+      link.textContent = name;
+      pages.appendChild(link);
+    });
+    menu.appendChild(pages);
+    addMobileCityLinks(menu);
+
+    const backdrop = document.createElement("button");
+    backdrop.className = "mmf-home-menu-backdrop";
+    backdrop.type = "button";
+    backdrop.setAttribute("aria-label", "Close menu");
+    backdrop.hidden = true;
+    header.appendChild(menu);
+    header.appendChild(backdrop);
+    return menu;
   }
 
   function buildFooterAndContactBar() {
@@ -65,13 +265,13 @@
         <div class="mmf-home-footer-inner">
           <div class="mmf-home-footer-columns">
             <div class="mmf-home-footer-brand">
-              <a href="/" aria-label="Gunzia Balloon Decor home"><img src="/gunzialogo1.jpeg" alt="Gunzia Balloon Decor"></a>
+              <a href="${sitePath("/")}" aria-label="Gunzia Balloon Decor home"><img src="${sitePath("/gunzialogo1.jpeg")}" alt="Gunzia Balloon Decor"></a>
               <p>Gunzia Balloon Decor creates customized decoration for birthdays, anniversaries, baby showers, proposals and festive events.</p>
             </div>
-            <div><h2>Shop</h2><a href="/shop/AdultBirthday.html?cid=5926762">Adult Birthday</a><a href="/shop/KidsBirthday.html?cid=5926781">Kids Birthday</a><a href="/shop/AnniversaryDecor.html?cid=5926792">Anniversary Decor</a><a href="/shop/BabyShower.html?cid=5926794">Baby Shower</a><a href="/shop/RoomDecorations.html?cid=5926766">Room Decorations</a></div>
+            <div><h2>Shop</h2><a href="${sitePath("/shop/AdultBirthday.html?cid=5926762")}">Adult Birthday</a><a href="${sitePath("/shop/KidsBirthday.html?cid=5926781")}">Kids Birthday</a><a href="${sitePath("/shop/AnniversaryDecor.html?cid=5926792")}">Anniversary Decor</a><a href="${sitePath("/shop/BabyShower.html?cid=5926794")}">Baby Shower</a><a href="${sitePath("/shop/RoomDecorations.html?cid=5926766")}">Room Decorations</a></div>
             <div><h2>Contact us</h2><a href="tel:+918302151144">+91 83021 51144</a><a href="mailto:gunziaballoondecor@gmail.com">gunziaballoondecor@gmail.com</a><a href="https://wa.me/918302151144">WhatsApp</a></div>
             <div><h2>Location</h2><p>318, Bajhera Rd, Sector 105,<br>Near Dwarka Expressway,<br>Gurgaon, Haryana 122006</p></div>
-            <div><h2>Important Links</h2><a href="/">Home</a><a href="/faq.html">FAQs</a><a href="/refund.html">Cancellation and Refund</a><a href="/p/aboutus.html">About Us</a><a href="/blog.html">Blogs</a></div>
+            <div><h2>Important Links</h2><a href="${sitePath("/")}">Home</a><a href="${sitePath("/faq.html")}">FAQs</a><a href="${sitePath("/refund.html")}">Cancellation and Refund</a><a href="${sitePath("/p/aboutus.html")}">About Us</a><a href="${sitePath("/blog.html")}">Blogs</a></div>
           </div>
           <section class="mmf-home-footer-about">
             <h2>Professional Balloon Decoration Services – Gunzia Balloon Decor</h2>
@@ -86,7 +286,7 @@
       Object.keys(services).forEach(function (name) {
         const service = services[name];
         const link = document.createElement("a");
-        link.href = "/shop/" + service.slug + ".html?cid=" + service.cid;
+        link.href = sitePath("/shop/" + service.slug + ".html?cid=" + service.cid);
         link.textContent = name;
         footer.querySelector(".mmf-home-footer-service-links").appendChild(link);
       });
@@ -114,7 +314,7 @@
 
     const navLinks = header.querySelector(".nav-links");
     if (navLinks) {
-      navLinks.querySelectorAll("details").forEach(function (item) {
+      navLinks.querySelectorAll(":scope > details").forEach(function (item) {
         const summary = item.querySelector(":scope > summary");
         if (!summary) return;
         const label = summary.textContent.trim();
@@ -127,7 +327,7 @@
           item.dataset.mmfDropdownBound = "true";
           item.addEventListener("toggle", function () {
             if (!item.open) return;
-            navLinks.querySelectorAll("details").forEach(function (other) {
+            navLinks.querySelectorAll(":scope > details").forEach(function (other) {
               if (other !== item) other.open = false;
             });
           });
@@ -142,8 +342,14 @@
       (homeHeaderRow && homeHeaderRow.querySelector(".mmf-home-header-start")) ||
       (headerRow && headerRow.firstElementChild);
     const existingCityMenu = header.querySelector(".mmf-city-menu");
+    createMobileMenu(header);
+    attachMenuBehaviour(header);
 
     function placeCityMenu(cityMenu) {
+      if (window.matchMedia("(max-width: 800px)").matches) {
+        cityMenu.remove();
+        return;
+      }
       if (navLinks && window.matchMedia("(min-width: 801px)").matches) {
         cityMenu.classList.add("mmf-city-menu-nav");
         const moreItem = Array.from(navLinks.children).find(function (item) {
@@ -211,10 +417,13 @@
       return;
     }
 
-    if (!document.querySelector('link[href="/city-landing.css"]')) {
+    const cityStylesheetUrl = new URL(sitePath("/city-landing.css"), location.href).href;
+    if (![...document.querySelectorAll('link[rel="stylesheet"]')].some(function (link) {
+      return link.href === cityStylesheetUrl;
+    })) {
       const stylesheet = document.createElement("link");
       stylesheet.rel = "stylesheet";
-      stylesheet.href = "/city-landing.css";
+      stylesheet.href = cityStylesheetUrl;
       document.head.appendChild(stylesheet);
     }
 
@@ -231,15 +440,21 @@
     const cityLinks = document.createElement("nav");
     cityLinks.className = "mmf-city-menu-list";
     cityLinks.setAttribute("aria-label", "City pages");
-    [
-      ["Faridabad", "/balloon-decoration-faridabad/"],
-      ["Gurgaon", "/balloon-decoration-gurgaon/"],
-      ["Chandigarh", "/balloon-decoration-chandigarh/"],
-    ].forEach(function (city) {
+    cities.forEach(function (city) {
       const link = document.createElement("a");
-      link.href = city[1];
-      link.textContent = city[0];
+      link.href = sitePath("/" + city.slug + "/");
+      link.textContent = city.name;
       cityLinks.appendChild(link);
+      const areas = document.createElement("details");
+      areas.className = "mmf-city-menu-areas";
+      const areaSummary = document.createElement("summary");
+      areaSummary.textContent = city.name + " Areas";
+      areas.appendChild(areaSummary);
+      const areaLinks = document.createElement("div");
+      areaLinks.className = "mmf-city-menu-area-links";
+      addAreaLinks(areaLinks, city);
+      areas.appendChild(areaLinks);
+      cityLinks.appendChild(areas);
     });
     cityMenu.appendChild(cityLinks);
     placeCityMenu(cityMenu);
@@ -251,7 +466,7 @@
     }
 
     const script = document.createElement("script");
-    script.src = "/seo-internal-links.js";
+    script.src = sitePath("/seo-internal-links.js");
     script.dataset.siteSeoLinks = "true";
     document.head.appendChild(script);
   }
@@ -290,7 +505,7 @@
     }
 
     const query = search || "?cid=" + service.cid;
-    return "/shop/" + slug + ".html" + query;
+    return sitePath("/shop/" + slug + ".html" + query);
   }
 
   document.addEventListener(
@@ -304,19 +519,22 @@
       const link = target.closest("a[href]");
       if (link) {
         const url = new URL(link.href, location.href);
-        const pagePath = url.pathname.replace(/\/+$/, "");
+        const pathWithoutBase = siteBasePath && url.pathname.startsWith(siteBasePath)
+          ? url.pathname.slice(siteBasePath.length) || "/"
+          : url.pathname;
+        const pagePath = pathWithoutBase.replace(/\/+$/, "") || "/";
         if (pagePath === "/faq" || pagePath === "/refund") {
           event.preventDefault();
           event.stopImmediatePropagation();
           const localPage = pagePath === "/faq" ? "/faq.html" : "/refund.html";
-          location.assign(localPage + url.search + url.hash);
+          location.assign(sitePath(localPage) + url.search + url.hash);
           return;
         }
 
         if (pagePath === "/blog") {
           event.preventDefault();
           event.stopImmediatePropagation();
-          location.assign("/blog.html" + url.search + url.hash);
+          location.assign(sitePath("/blog.html") + url.search + url.hash);
           return;
         }
 
@@ -324,7 +542,7 @@
           event.preventDefault();
           event.stopImmediatePropagation();
           location.assign(
-            "/blog/balloon-decoration-ideas-for-birthday-parties-gurgaon.html" +
+            sitePath("/blog/balloon-decoration-ideas-for-birthday-parties-gurgaon.html") +
               url.search +
               url.hash,
           );
@@ -334,25 +552,25 @@
         if (pagePath === "/p/partyplanner" || pagePath === "/kidspartyplanner") {
           event.preventDefault();
           event.stopImmediatePropagation();
-          location.assign("/p/partyplanner.html" + url.search + url.hash);
+          location.assign(sitePath("/p/partyplanner.html") + url.search + url.hash);
           return;
         }
 
         if (pagePath === "/p/aboutus") {
           event.preventDefault();
           event.stopImmediatePropagation();
-          location.assign("/p/aboutus.html" + url.search + url.hash);
+          location.assign(sitePath("/p/aboutus.html") + url.search + url.hash);
           return;
         }
 
-        if (url.pathname.startsWith("/product/")) {
+        if (pagePath.startsWith("/product/")) {
           event.preventDefault();
           event.stopImmediatePropagation();
-          location.assign(new URL(url.pathname + url.search + url.hash, sourceSite).href);
+          location.assign(new URL(pagePath + url.search + url.hash, sourceSite).href);
           return;
         }
 
-        const category = url.pathname.match(/\/shop\/([^/]+)\/?$/);
+        const category = pagePath.match(/\/shop\/([^/]+)\/?$/);
         const destination = category && destinationFor(category[1], url.search);
         if (destination) {
           event.preventDefault();
@@ -367,7 +585,7 @@
       if (blogCard) {
         event.preventDefault();
         event.stopImmediatePropagation();
-        location.assign("/blog/balloon-decoration-ideas-for-birthday-parties-gurgaon.html");
+        location.assign(sitePath("/blog/balloon-decoration-ideas-for-birthday-parties-gurgaon.html"));
         return;
       }
 
@@ -375,7 +593,7 @@
       if (localPage) {
         event.preventDefault();
         event.stopImmediatePropagation();
-        location.assign(localPage);
+        location.assign(sitePath(localPage));
         return;
       }
 

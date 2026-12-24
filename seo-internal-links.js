@@ -1,4 +1,6 @@
 (function () {
+  const siteBasePath = location.hostname.endsWith(".github.io") ? "/Gunzia-Balloon" : "";
+  const sitePath = (path) => (path.startsWith("/") ? siteBasePath + path : path);
   const cities = [
     {
       key: "faridabad",
@@ -227,11 +229,14 @@
       return;
     }
 
-    const path = location.pathname.replace(/\/index\.html?$/i, "").replace(/\/+$/, "") || "/";
+    const pathname = siteBasePath && location.pathname.startsWith(siteBasePath)
+      ? location.pathname.slice(siteBasePath.length) || "/"
+      : location.pathname;
+    const path = pathname.replace(/\/index\.html?$/i, "").replace(/\/+$/, "") || "/";
     const groups = [];
     const currentPath = path.toLowerCase();
     const isCurrentLink = function (href) {
-      return new URL(href, location.origin).pathname.replace(/\/+$/, "").toLowerCase() === currentPath;
+      return new URL(sitePath(href), location.href).pathname.replace(/\/+$/, "").toLowerCase() === currentPath;
     };
     function addGroup(title, links) {
       const unique = [];
@@ -366,7 +371,7 @@
 
     const stylesheet = document.createElement("link");
     stylesheet.rel = "stylesheet";
-    stylesheet.href = "/seo-internal-links.css";
+    stylesheet.href = sitePath("/seo-internal-links.css");
     document.head.appendChild(stylesheet);
 
     const section = document.createElement("section");
@@ -390,7 +395,7 @@
       group.links.forEach(function (link) {
         const item = document.createElement("li");
         const anchor = document.createElement("a");
-        anchor.href = link.href;
+        anchor.href = sitePath(link.href);
         anchor.textContent = link.label;
         item.appendChild(anchor);
         list.appendChild(item);
