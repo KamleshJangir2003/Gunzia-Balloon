@@ -1505,3 +1505,13 @@ header .mmf-city-header-row > .mmf-city-header-start {
     overflow-wrap: anywhere;
   }
 }
+
+/* Single menubar: hide desktop nav on mobile; hide injected mobile drawer on desktop */
+@media (max-width: 800px) {
+  .nav-links { display: none !important; }
+}
+@media (min-width: 801px) {
+  .mmf-home-menu-toggle,
+  .mmf-home-menu,
+  .mmf-home-menu-backdrop { display: none !important; }
+}
